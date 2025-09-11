@@ -2,9 +2,9 @@
 
 /*** ---- FASES DE LEDS (tus pines) ---- ***/
 const uint8_t LEDS_ALL[]  = {13, 12, 11, 10, 9};
-const uint8_t LEDS_RED[]  = {13, 10};   // rojos (10 s)
-const uint8_t LEDS_BLUE[] = {12};       // azul  (20 s)
-const uint8_t LEDS_YEL[]  = {11, 9};    // amarillos (5 s)
+const uint8_t LEDS_RED[]  = {13, 10};   // rojos (15 s)
+const uint8_t LEDS_BLUE[] = {12};       // azul  (30 s)
+const uint8_t LEDS_YEL[]  = {11, 9};    // amarillos (10 s)
 
 const uint8_t N_ALL  = sizeof(LEDS_ALL)  / sizeof(LEDS_ALL[0]);
 const uint8_t N_RED  = sizeof(LEDS_RED)  / sizeof(LEDS_RED[0]);
